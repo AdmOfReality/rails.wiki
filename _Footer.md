@@ -1,1 +1,1 @@
-Link to [er_diagram](https://drive.google.com/file/d/1dJnvhS6_pOfDSkFi7zTwU5K3deYgrMdm/view?usp=drive_link)
+Link to [er_diagram](https://drive.google.com/file/d/1dJnvhS6_pOfDSkFi7zTwU5K3deYgrMdm/view?usp=sharing)
